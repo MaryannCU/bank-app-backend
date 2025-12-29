@@ -238,7 +238,7 @@ jobs:
     - name: Clone Kubernetes manifest repo
       run: |
         git clone https://${{ secrets.GIT_USERNAME }}:${{ secrets.GIT_PASSWORD }}@github.com/MaryannCU/kubernetes-manifest.git
-        cd Kkubernetes-manifest
+        cd kubernetes-manifest
         git config --global user.email "unachukwumaryann@gmail.com"
         git config --global user.name "maryanncu"
 
